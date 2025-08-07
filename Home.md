@@ -17,7 +17,7 @@ Whether you're practicing socket programming, building network tools, or just wa
 
 ### Quick links
 
-* soon...
+* [![SECURITY.md](https://img.shields.io/badge/Security-Read-blue?logo=github)](./SECURITY.md)
 
 ---
 
