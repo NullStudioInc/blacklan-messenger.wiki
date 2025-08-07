@@ -188,6 +188,7 @@ ENCRYPTION_KEY | Key for XOR encryption | defaultkey
 <ul>
 <li>
 <p>Include the license</p>
+<p>See [`LICENSE`](https://github.com/NullStudio-dev/blacklan-messenger/blob/main/LICENSE) for full details.</p>
 </li>
 <li>
 <p>Share any changes under the same license</p>
@@ -196,5 +197,10 @@ ENCRYPTION_KEY | Key for XOR encryption | defaultkey
 <p>Provide attribution</p>
 </li>
 </ul>
+<p align="center">
+  <a href="https://github.com/NullStudio-dev/blacklan-messenger">
+    🔙 Back to Repository
+  </a>
+</p>
 <hr>
 <p>Built with ❤️ by <a href="https://github.com/NullStudio-dev">NullStudio</a></p>
