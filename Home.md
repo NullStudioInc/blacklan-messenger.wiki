@@ -1,0 +1,24 @@
+
+# BlackLAN Messenger — Home
+
+Welcome to **BlackLAN**, a powerful terminal-only LAN messenger designed for developers who want full control over their network communication (I build it for fun actually).
+
+Built with raw Python sockets, BlackLAN offers:
+
+* Multi-user real-time chat over local networks
+* Hacker-style terminal UI with colored logs and command handling
+* Admin features like kick, ban, and mute
+* Simple XOR encryption (demo purpose only)
+* Extensible, clean codebase for learning and customization
+
+Whether you're practicing socket programming, building network tools, or just want a sleek local chat system, BlackLAN provides a solid foundation.
+
+---
+
+### Quick links
+
+* soon...
+
+---
+
+Feel free to explore the wiki to learn more and contribute!
