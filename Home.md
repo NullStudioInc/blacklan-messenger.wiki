@@ -1,6 +1,6 @@
 
 # BlackLAN Messenger — Home
-
+![Preview](https://github.com/user-attachments/assets/614fe1b7-1a36-4984-a329-28de5a8c73a9)
 Welcome to **BlackLAN**, a powerful terminal-only LAN messenger designed for developers who want full control over their network communication (I build it for fun actually).
 
 Built with raw Python sockets, BlackLAN offers:
