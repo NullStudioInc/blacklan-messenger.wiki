@@ -9,10 +9,22 @@
 </p>
 
 <p align="center">
-  <strong>Support NullStudio on other platforms:</strong><br><br>
-
-  <a href="https://github.com/sponsors/RDXFGXY1">GitHub Sponsors</a> • 
-  <a href="https://www.patreon.com/NullStudio001">Patreon</a> • 
-  <a href="https://liberapay.com/kyros">Liberapay</a> • 
-  <a href="https://opencollective.com/rdxfgxy1">OpenCollective</a>
+  <a href="https://github.com/sponsors/RDXFGXY1">
+    <img src="https://img.shields.io/badge/GitHub_Sponsors-💖-181717?style=for-the-badge&logo=github" alt="GitHub Sponsors" />
+  </a>
+  <a href="https://www.patreon.com/NullStudio001">
+    <img src="https://img.shields.io/badge/Patreon-Become%20a%20Patron-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon" />
+  </a>
+  <a href="https://liberapay.com/kyros">
+    <img src="https://img.shields.io/badge/Liberapay-Donate-F6C915?style=for-the-badge&logo=liberapay&logoColor=black" alt="Liberapay" />
+  </a>
+  <a href="https://opencollective.com/rdxfgxy1">
+    <img src="https://img.shields.io/badge/OpenCollective-Back%20Us-3385FF?style=for-the-badge&logo=opencollective&logoColor=white" alt="Open Collective" />
+  </a>
 </p>
+<p align="center">
+  <a href="mailto:nullstudio.dev@proton.me">
+    <img src="https://img.shields.io/badge/Email-nullstudio.dev@proton.me-blue?style=for-the-badge&logo=email&logoColor=white" alt="Email" />
+  </a>
+</p>
+
