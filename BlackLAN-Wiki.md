@@ -9,46 +9,46 @@
 <h2>Table of Contents</h2>
 <ul>
 <li>
-<p><a href="https://chatgpt.com/c/6893f2f2-9bec-832b-9f91-13d42cdfd4e7#overview">Overview</a></p>
+<p><a href="https://github.com/NullStudio-dev/blacklan-messenger/wiki/BlackLAN-Wiki#overview">Overview</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/6893f2f2-9bec-832b-9f91-13d42cdfd4e7#installation">Installation</a></p>
+<p><a href="https://github.com/NullStudio-dev/blacklan-messenger/wiki/BlackLAN-Wiki#installation">Installation</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/6893f2f2-9bec-832b-9f91-13d42cdfd4e7#configuration">Configuration</a></p>
+<p><a href="https://github.com/NullStudio-dev/blacklan-messenger/wiki/BlackLAN-Wiki#configuration">Configuration</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/6893f2f2-9bec-832b-9f91-13d42cdfd4e7#usage">Usage</a></p>
+<p><a href="https://github.com/NullStudio-dev/blacklan-messenger/wiki/BlackLAN-Wiki#usage">Usage</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/6893f2f2-9bec-832b-9f91-13d42cdfd4e7#commands">Commands</a></p>
+<p><a href="https://github.com/NullStudio-dev/blacklan-messenger/wiki/BlackLAN-Wiki#commands">Commands</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/6893f2f2-9bec-832b-9f91-13d42cdfd4e7#admin-features">Admin Features</a></p>
+<p><a href="https://github.com/NullStudio-dev/blacklan-messenger/wiki/BlackLAN-Wiki#admin-features">Admin Features</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/6893f2f2-9bec-832b-9f91-13d42cdfd4e7#encryption">Encryption</a></p>
+<p><a href="https://github.com/NullStudio-dev/blacklan-messenger/wiki/BlackLAN-Wiki#encryption">Encryption</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/6893f2f2-9bec-832b-9f91-13d42cdfd4e7#terminal-ux">Terminal UX</a></p>
+<p><a href="https://github.com/NullStudio-dev/blacklan-messenger/wiki/BlackLAN-Wiki#terminal-ux">Terminal UX</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/6893f2f2-9bec-832b-9f91-13d42cdfd4e7#testing">Testing</a></p>
+<p><a href="https://github.com/NullStudio-dev/blacklan-messenger/wiki/BlackLAN-Wiki#testing">Testing</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/6893f2f2-9bec-832b-9f91-13d42cdfd4e7#troubleshooting">Troubleshooting</a></p>
+<p><a href="https://github.com/NullStudio-dev/blacklan-messenger/wiki/BlackLAN-Wiki#troubleshooting">Troubleshooting</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/6893f2f2-9bec-832b-9f91-13d42cdfd4e7#security-warnings">Security Warnings</a></p>
+<p><a href="https://github.com/NullStudio-dev/blacklan-messenger/wiki/BlackLAN-Wiki#security-warnings">Security Warnings</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/6893f2f2-9bec-832b-9f91-13d42cdfd4e7#development-notes">Development Notes</a></p>
+<p><a href="https://github.com/NullStudio-dev/blacklan-messenger/wiki/BlackLAN-Wiki#development-notes">Development Notes</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/6893f2f2-9bec-832b-9f91-13d42cdfd4e7#contributing">Contributing</a></p>
+<p><a href="https://github.com/NullStudio-dev/blacklan-messenger/wiki/BlackLAN-Wiki#contributing">Contributing</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/6893f2f2-9bec-832b-9f91-13d42cdfd4e7#license">License</a></p>
+<p><a href="https://github.com/NullStudio-dev/blacklan-messenger/wiki/BlackLAN-Wiki#license">License</a></p>
 </li>
 </ul>
 <hr>
